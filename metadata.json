@@ -1,0 +1,7 @@
+{
+  "name": "BiteDash - Smart Food Delivery",
+  "description": "A comprehensive food delivery platform with real-time tracking, multi-role dashboards, and smart restaurant discovery.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
